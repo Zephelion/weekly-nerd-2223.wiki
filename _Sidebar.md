@@ -1,5 +1,5 @@
 * [[Weekly Nerd]]
-    * [Susan Lau]()
+    * [Susan Lau](nerds/susanlau.md)
     * [Deanna Bosschert]()
     * [Chazz Mannering]()
     * [Cyd Stumpel]()

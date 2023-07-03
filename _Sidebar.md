@@ -1,0 +1,11 @@
+* [[Weekly Nerd]]
+    * [Susan Lau]()
+    * [Deanna Bosschert]()
+    * [Chazz Mannering]()
+    * [Cyd Stumpel]()
+    * [Aaron Gustafson]()
+    * [Niels Leenheer]()
+    * [Hidde de Vries.]()
+    * [Level30Wizards]()
+    * [NXT Museum]()
+    * [Brian Buwuah]()

@@ -10,3 +10,7 @@
     * [NXT Museum](https://github.com/Zephelion/weekly-nerd-2223/wiki/NXT-Museum)
     * [Brian Buwuah](https://github.com/Zephelion/weekly-nerd-2223/wiki/Brian-Buwuah)
     * [Chanel Mepschen](https://github.com/Zephelion/weekly-nerd-2223/wiki/Chanel-Mepschen)
+* [[Articles]]
+    * [React]()
+    * [Svelte]()
+    * [TypeScript]()

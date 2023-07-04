@@ -13,4 +13,4 @@
 * [[Articles]]
     * [Why you should use svelte instead of NextJS](https://github.com/Zephelion/weekly-nerd-2223/wiki/Why-you-should-use-Svelte-instead-of-next)
     * [Can 3d elements make or break your website?](https://github.com/Zephelion/weekly-nerd-2223/wiki/3D-element-in-website)
-    * [TypeScript]()
+    * [TypeScript](https://github.com/Zephelion/weekly-nerd-2223/wiki/TypeScript)

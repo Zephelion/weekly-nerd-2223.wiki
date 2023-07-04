@@ -26,3 +26,8 @@ Implementing 3D elements requires specialized knowledge and expertise. It involv
 ## Conclusion
 Integrating 3D elements into web design can bring numerous benefits, including enhanced visual appeal, improved user engagement, effective storytelling, and brand differentiation. However, it is crucial to consider the potential challenges, such as increased development complexity, performance considerations, accessibility issues, and compatibility concerns. By weighing the pros and cons and carefully planning
 
+## References
+* https://webflow.com/blog/3d-design-website
+* https://www.editorx.com/shaping-design/article/digital-design-trends-2022-interactive-3d-elements
+* https://www.vev.design/blog/3d-website-examples/
+

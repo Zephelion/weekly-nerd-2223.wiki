@@ -11,6 +11,6 @@
     * [Brian Buwuah](https://github.com/Zephelion/weekly-nerd-2223/wiki/Brian-Buwuah)
     * [Chanel Mepschen](https://github.com/Zephelion/weekly-nerd-2223/wiki/Chanel-Mepschen)
 * [[Articles]]
-    * [React]()
+    * [Why you should use svelte instead of NextJS](https://github.com/Zephelion/weekly-nerd-2223/wiki/Why-you-should-use-Svelte-instead-of-next)
     * [Svelte]()
     * [TypeScript]()

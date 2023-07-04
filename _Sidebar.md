@@ -12,5 +12,5 @@
     * [Chanel Mepschen](https://github.com/Zephelion/weekly-nerd-2223/wiki/Chanel-Mepschen)
 * [[Articles]]
     * [Why you should use svelte instead of NextJS](https://github.com/Zephelion/weekly-nerd-2223/wiki/Why-you-should-use-Svelte-instead-of-next)
-    * [Svelte]()
+    * [Can 3d elements make or break your website?]()
     * [TypeScript]()
